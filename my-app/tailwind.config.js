@@ -6,6 +6,7 @@ module.exports = {
       fontFamily: {
         archivo: ["Archivo", "sans-serif"],
         bebas: ["Bebas Neue", "cursive"],
+        timesNewRoman: ["Times New Roman", "serif"],
       },
       colors: {
         primary: "rgba(130, 111, 199, 1)", // warna custom
